@@ -1,0 +1,12 @@
+[project]
+name = "LifeSync-6a2e4"
+version = "1.0.0"
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+description = "A personalized health and life management system."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["LifeSync", "Doctors", "Home", "Stores", "users"]
